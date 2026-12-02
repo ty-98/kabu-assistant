@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T05:30:20+09:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T13:59:00+09:00",
   "price_source": "yahoo_chart",
   "status": "empty",
   "errors": [
@@ -11,5 +11,5 @@
   "fx": null,
   "positions": [],
   "alerts": [],
-  "summary_text": "【2026-12-01 日次点検】\n保有台帳が空\n- 保有台帳 (data/holdings.csv) が空"
+  "summary_text": "【2026-12-02 日次点検】\n保有台帳が空\n- 保有台帳 (data/holdings.csv) が空"
 }
